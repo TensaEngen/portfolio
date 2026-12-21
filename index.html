@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imran Shittu — Software &amp; Data</title>
+    <meta name="description" content="Portfolio of Imran Shittu (TensaEngen), a Computer Science student at AFIT Kaduna.">
+    <link rel="stylesheet" href="lib/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/27f76c710b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand" href="#header" aria-label="Imran Shittu home">
+                <img src="lib/images/LOGO.png" alt="">
+                <span>Imran Shittu</span>
+            </a>
+            <nav class="desktop-nav" aria-label="Primary navigation">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#portfolio">Projects</a>
+                <a class="nav-contact" href="#contact">Contact</a>
+            </nav>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="sidemenu" aria-label="Open navigation">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
+        <nav id="sidemenu" class="mobile-nav" aria-label="Mobile navigation">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#portfolio">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="header" class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow">TensaEngen · AFIT Kaduna</p>
+                <h1 id="hero-title">Hi, I'm <span>Imran</span></h1>
+                <p class="role">Software &amp; Data Engineer · AFIT Kaduna</p>
+                <p class="summary">I turn messy records and repetitive workflows into clean, reliable systems. My experience spans data validation, reporting, workflow automation, and practical software.</p>
+                <p class="location">Abuja / Kaduna · Remote ready</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#portfolio">View My Work</a>
+                    <a class="button button-secondary" href="#contact">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-photo">
+                <img src="lib/images/ban2-converted.webp" alt="Imran Shittu" width="1200" height="900">
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <div class="section-heading">
+                <h2>About</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-intro">
+                    <p>Computer Science student focused on accurate data, dependable reporting, and useful software.</p>
+                </div>
+                <div class="about-content">
+                    <p>Hands-on experience in enterprise data entry, multi-sheet record validation, database management, and workflow automation gained within a public-sector research department. I digitize operational logs, identify null values and formatting anomalies, and maintain strict data confidentiality while supporting remote teams with accurate, on-time deliverables.</p>
+                    <dl class="quick-strip">
+                        <div><dt>Current</dt><dd>B.Sc. Computer Science, AFIT Kaduna</dd></div>
+                        <div><dt>Experience</dt><dd>Research &amp; Statistics, SIWES</dd></div>
+                        <div><dt>Online</dt><dd>TensaEngen</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section" aria-labelledby="skills-title">
+            <div class="section-heading">
+                <h2 id="skills-title">Skills &amp; Experience</h2>
+            </div>
+            <div class="tabs" role="tablist" aria-label="About details">
+                <button class="tab active" type="button" role="tab" aria-selected="true" aria-controls="skills-panel" onclick="opentab(event, 'skills-panel')">Skills</button>
+                <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="experience-panel" onclick="opentab(event, 'experience-panel')">Experience</button>
+                <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="education-panel" onclick="opentab(event, 'education-panel')">Education</button>
+            </div>
+            <div class="tab-panels">
+                <div class="tab-panel active" id="skills-panel" role="tabpanel">
+                    <dl class="record-list">
+                        <div><dt>Data entry</dt><dd>Microsoft Excel, Google Sheets, data validation, conditional formatting, multi-sheet normalization</dd></div>
+                        <div><dt>Reporting</dt><dd>Microsoft Power BI, ETL, DAX, Microsoft SQL, CSV/Excel extraction</dd></div>
+                        <div><dt>Automation</dt><dd>Python (pandas), Java, JavaScript (Node.js), Git, VS Code</dd></div>
+                    </dl>
+                </div>
+                <div class="tab-panel" id="experience-panel" role="tabpanel">
+                    <dl class="record-list">
+                        <div><dt>Jul–Sep 2026</dt><dd>SIWES Intern, NEMSA Research &amp; Statistics Department</dd></div>
+                        <div><dt>Sep 2022–Feb 2023</dt><dd>Data Analytics Trainee, Advance Career UK (remote)</dd></div>
+                        <div><dt>Jan–Sep 2022</dt><dd>Python Capacity Building Participant, Zion Study Center</dd></div>
+                    </dl>
+                </div>
+                <div class="tab-panel" id="education-panel" role="tabpanel">
+                    <dl class="record-list">
+                        <div><dt>Present</dt><dd>B.Sc. Computer Science (in progress), AFIT Kaduna</dd></div>
+                        <div><dt>2021–2024</dt><dd>WASSCE &amp; NECO, Government Secondary School, Byazhin</dd></div>
+                        <div><dt>Certificates</dt><dd>Power BI &amp; SQL — ACUK; Python Capacity Building — Zion Study Center</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section class="section capabilities-section" aria-labelledby="capabilities-title">
+            <div class="section-heading">
+                <h2 id="capabilities-title">Capabilities</h2>
+            </div>
+            <div class="capability-grid">
+                <article class="capability-card">
+                    <h3>Operational automation</h3>
+                    <p>Python, Java, and Node.js utilities for file handling, validation, record merging, and anomaly detection.</p>
+                </article>
+                <article class="capability-card">
+                    <h3>Data utilities</h3>
+                    <p>High-accuracy digitization, spreadsheet normalization, duplicate/null detection, and technical log management.</p>
+                </article>
+                <article class="capability-card">
+                    <h3>Analysis &amp; reporting</h3>
+                    <p>Power BI dashboards and analytical summaries built from clean data with ETL workflows and DAX measures.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <h2 id="projects-title">Selected Work</h2>
+            </div>
+            <div class="project-grid">
+                <article class="project-card">
+                    <a class="project-image" href="https://github.com/TensaEngen" target="_blank" rel="noopener">
+                        <img src="lib/images/app.png" alt="PDF-to-Excel Extractor">
+                    </a>
+                    <p class="project-type">Java · Data automation</p>
+                    <h3><a href="https://github.com/TensaEngen" target="_blank" rel="noopener">PDF-to-Excel Extractor</a></h3>
+                    <p>Built during SIWES to extract generational, transmission, and bilateral feeder tables, with progress feedback for batch processing.</p>
+                </article>
+                <article class="project-card">
+                    <a class="project-image" href="https://github.com/TensaEngen" target="_blank" rel="noopener">
+                        <img src="lib/images/uiux.jpg" alt="Study & Session Tracker">
+                    </a>
+                    <p class="project-type">Python · Flask · SQLite · JavaScript</p>
+                    <h3><a href="https://github.com/TensaEngen" target="_blank" rel="noopener">Study &amp; Session Tracker</a></h3>
+                    <p>A local timer with reload recovery, REST endpoints, persistent sessions, and Chart.js analytics.</p>
+                </article>
+                <article class="project-card">
+                    <a class="project-image" href="https://github.com/TensaEngen" target="_blank" rel="noopener">
+                        <img src="lib/images/web.jpg" alt="Minecraft Bedrock Add-ons">
+                    </a>
+                    <p class="project-type">JavaScript · JSON UI</p>
+                    <h3><a href="https://github.com/TensaEngen" target="_blank" rel="noopener">Minecraft Bedrock Add-ons</a></h3>
+                    <p>Event-driven combat and dimension mechanics with custom HUD behavior.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+            <div class="section-heading">
+                <h2 id="contact-title">Contact</h2>
+            </div>
+            <div class="contact-grid">
+                <div>
+                    <p class="contact-kicker">Open to opportunities</p>
+                    <h3>Have a project or role in mind?</h3>
+                    <a class="email-link" href="mailto:shittuolaitan11@gmail.com">shittuolaitan11@gmail.com</a>
+                    <div class="social-icons">
+                        <a href="https://github.com/TensaEngen" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                        <a href="https://x.com/tensa_engen" target="_blank" rel="noopener" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                        <a href="https://www.linkedin.com/in/al-imran-shittu-a8740a258/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+                    </div>
+                    <a href="lib/my-cv.pdf" download class="button button-secondary">Download CV</a>
+                </div>
+                <form name="submit-to-google-sheet">
+                    <label for="name">Name</label>
+                    <input id="name" type="text" name="Name" required>
+                    <label for="email">Email</label>
+                    <input id="email" type="email" name="Email" required>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="Message" rows="5"></textarea>
+                    <button type="submit" class="button button-primary">Send message</button>
+                    <span id="msg" role="status"></span>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <p>© <span id="year"></span> Imran Shittu</p>
+            <p>TensaEngen</p>
+        </div>
+    </footer>
+
+    <script>
+        const tabs = document.querySelectorAll(".tab");
+        const panels = document.querySelectorAll(".tab-panel");
+
+        function opentab(evt, tabname) {
+            tabs.forEach(tab => {
+                tab.classList.remove("active");
+                tab.setAttribute("aria-selected", "false");
+            });
+            panels.forEach(panel => panel.classList.remove("active"));
+            evt.currentTarget.classList.add("active");
+            evt.currentTarget.setAttribute("aria-selected", "true");
+            document.getElementById(tabname).classList.add("active");
+        }
+
+        const sidemenu = document.getElementById("sidemenu");
+        const menuToggle = document.querySelector(".menu-toggle");
+
+        function setMenu(open) {
+            sidemenu.classList.toggle("open", open);
+            menuToggle.setAttribute("aria-expanded", String(open));
+        }
+
+        menuToggle.addEventListener("click", () => setMenu(menuToggle.getAttribute("aria-expanded") !== "true"));
+        sidemenu.querySelectorAll("a").forEach(link => link.addEventListener("click", () => setMenu(false)));
+
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbx1LZ7krcJ46S1QrZmHBWUSXk-zYX6avP7fhVtApu_zvvMwL9zzwz9FYcpLliYpgH_l/exec';
+        const form = document.forms['submit-to-google-sheet'];
+        const msg = document.getElementById("msg");
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            msg.textContent = "Sending...";
+            fetch(scriptURL, { method: 'POST', body: new FormData(form), mode: 'no-cors' })
+                .then(() => {
+                    msg.textContent = "Request sent.";
+                    form.reset();
+                })
+                .catch(error => {
+                    msg.textContent = "Unable to send. Please try again or use email.";
+                    console.error('Contact form error:', error);
+                });
+        });
+
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

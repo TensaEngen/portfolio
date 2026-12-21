@@ -1,0 +1,11 @@
+archive_v1/
+.vscode/
+*.log
+
+lib/images/Thumbs.db
+lib/images/personal-portfolio-img.zip
+lib/images/background - Copy.png
+lib/images/phone-background.png
+lib/images/ban1-converted.webp
+lib/images/ban3-converted.webp
+
